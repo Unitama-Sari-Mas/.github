@@ -1,6 +1,6 @@
 {
   "org": "Unitama-Sari-Mas",
-  "generatedAt": "2026-11-29T07:31:42.293Z",
+  "generatedAt": "2026-11-29T20:34:03.995Z",
   "includePrivate": true,
   "leaderDays": 30,
   "leaderMinAdditions": 20,
@@ -8,9 +8,9 @@
     "repos": 25,
     "active": 9,
     "stale": 16,
-    "commits30d": 381,
+    "commits30d": 375,
     "openIssues": 0,
-    "openPRs": 5,
+    "openPRs": 4,
     "ciFailing": 0
   },
   "repos": [
@@ -24,11 +24,11 @@
       "stars": 0,
       "forks": 0,
       "openIssues": 0,
-      "openPRs": 4,
-      "commits30d": 141,
+      "openPRs": 3,
+      "commits30d": 144,
       "ci": "none",
       "health": "active",
-      "pushedAt": "2026-11-29T07:30:55Z"
+      "pushedAt": "2026-11-29T07:36:58Z"
     },
     {
       "name": "Repo privat #2",
@@ -41,7 +41,7 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 1,
-      "commits30d": 163,
+      "commits30d": 157,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-11-26T09:55:07Z"
@@ -57,7 +57,7 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 0,
-      "commits30d": 69,
+      "commits30d": 66,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-11-20T01:59:04Z"
@@ -420,9 +420,9 @@
       "rank": 1,
       "name": "Nyoman Kesuma",
       "avatar": "https://github.com/nyomankesuma.png?size=48",
-      "qualifying": 57,
-      "additions": 12697,
-      "commits": 69,
+      "qualifying": 54,
+      "additions": 11935,
+      "commits": 66,
       "fixes": 8,
       "repos": 1
     },
@@ -430,10 +430,10 @@
       "rank": 2,
       "name": "Scaven",
       "avatar": "https://github.com/Devastator-19.png?size=48",
-      "qualifying": 53,
-      "additions": 23934,
+      "qualifying": 52,
+      "additions": 23696,
       "commits": 114,
-      "fixes": 43,
+      "fixes": 44,
       "repos": 3
     },
     {
@@ -442,8 +442,8 @@
       "avatar": "https://github.com/gardian-stack.png?size=48",
       "qualifying": 20,
       "additions": 4792,
-      "commits": 31,
-      "fixes": 5,
+      "commits": 30,
+      "fixes": 4,
       "repos": 1
     },
     {
