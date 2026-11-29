@@ -1,6 +1,6 @@
 {
   "org": "Unitama-Sari-Mas",
-  "generatedAt": "2026-11-28T20:07:46.074Z",
+  "generatedAt": "2026-11-29T07:31:42.293Z",
   "includePrivate": true,
   "leaderDays": 30,
   "leaderMinAdditions": 20,
@@ -8,9 +8,9 @@
     "repos": 25,
     "active": 9,
     "stale": 16,
-    "commits30d": 391,
+    "commits30d": 381,
     "openIssues": 0,
-    "openPRs": 4,
+    "openPRs": 5,
     "ciFailing": 0
   },
   "repos": [
@@ -24,11 +24,11 @@
       "stars": 0,
       "forks": 0,
       "openIssues": 0,
-      "openPRs": 3,
-      "commits30d": 136,
+      "openPRs": 4,
+      "commits30d": 141,
       "ci": "none",
       "health": "active",
-      "pushedAt": "2026-11-28T18:45:02Z"
+      "pushedAt": "2026-11-29T07:30:55Z"
     },
     {
       "name": "Repo privat #2",
@@ -57,7 +57,7 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 0,
-      "commits30d": 84,
+      "commits30d": 69,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-11-20T01:59:04Z"
@@ -420,10 +420,10 @@
       "rank": 1,
       "name": "Nyoman Kesuma",
       "avatar": "https://github.com/nyomankesuma.png?size=48",
-      "qualifying": 66,
-      "additions": 14001,
-      "commits": 84,
-      "fixes": 12,
+      "qualifying": 57,
+      "additions": 12697,
+      "commits": 69,
+      "fixes": 8,
       "repos": 1
     },
     {
@@ -431,8 +431,8 @@
       "name": "Scaven",
       "avatar": "https://github.com/Devastator-19.png?size=48",
       "qualifying": 53,
-      "additions": 25003,
-      "commits": 111,
+      "additions": 23934,
+      "commits": 114,
       "fixes": 43,
       "repos": 3
     },
