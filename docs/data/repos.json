@@ -1,6 +1,6 @@
 {
   "org": "Unitama-Sari-Mas",
-  "generatedAt": "2026-11-30T08:27:48.530Z",
+  "generatedAt": "2026-12-01T02:10:53.243Z",
   "includePrivate": true,
   "leaderDays": 30,
   "leaderMinAdditions": 20,
@@ -8,7 +8,7 @@
     "repos": 25,
     "active": 10,
     "stale": 15,
-    "commits30d": 367,
+    "commits30d": 355,
     "openIssues": 0,
     "openPRs": 4,
     "ciFailing": 0
@@ -28,7 +28,7 @@
       "commits30d": 4,
       "ci": "none",
       "health": "active",
-      "pushedAt": "2026-11-30T07:06:59Z"
+      "pushedAt": "2026-11-30T09:24:32Z"
     },
     {
       "name": "Repo privat #2",
@@ -73,7 +73,7 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 1,
-      "commits30d": 151,
+      "commits30d": 149,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-11-26T09:55:07Z"
@@ -89,7 +89,7 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 0,
-      "commits30d": 63,
+      "commits30d": 53,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-11-20T01:59:04Z"
@@ -430,19 +430,19 @@
       "rank": 2,
       "name": "Nyoman Kesuma",
       "avatar": "https://github.com/nyomankesuma.png?size=48",
-      "qualifying": 51,
-      "additions": 10668,
-      "commits": 63,
-      "fixes": 8,
+      "qualifying": 42,
+      "additions": 8842,
+      "commits": 53,
+      "fixes": 7,
       "repos": 1
     },
     {
       "rank": 3,
       "name": "gardian-stack",
       "avatar": "https://github.com/gardian-stack.png?size=48",
-      "qualifying": 20,
-      "additions": 4792,
-      "commits": 30,
+      "qualifying": 19,
+      "additions": 4746,
+      "commits": 29,
       "fixes": 4,
       "repos": 1
     },
