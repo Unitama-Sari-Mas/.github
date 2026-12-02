@@ -1,6 +1,6 @@
 {
   "org": "Unitama-Sari-Mas",
-  "generatedAt": "2026-12-01T02:10:53.243Z",
+  "generatedAt": "2026-12-02T02:38:05.654Z",
   "includePrivate": true,
   "leaderDays": 30,
   "leaderMinAdditions": 20,
@@ -8,7 +8,7 @@
     "repos": 25,
     "active": 10,
     "stale": 15,
-    "commits30d": 355,
+    "commits30d": 350,
     "openIssues": 0,
     "openPRs": 4,
     "ciFailing": 0
@@ -24,6 +24,22 @@
       "stars": 0,
       "forks": 0,
       "openIssues": 0,
+      "openPRs": 1,
+      "commits30d": 153,
+      "ci": "none",
+      "health": "active",
+      "pushedAt": "2026-12-01T14:28:26Z"
+    },
+    {
+      "name": "Repo privat #2",
+      "description": "",
+      "url": null,
+      "private": true,
+      "language": null,
+      "languageColor": null,
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
       "openPRs": 0,
       "commits30d": 4,
       "ci": "none",
@@ -31,7 +47,7 @@
       "pushedAt": "2026-11-30T09:24:32Z"
     },
     {
-      "name": "Repo privat #2",
+      "name": "Repo privat #3",
       "description": "",
       "url": null,
       "private": true,
@@ -47,7 +63,7 @@
       "pushedAt": "2026-11-30T03:04:21Z"
     },
     {
-      "name": "Repo privat #3",
+      "name": "Repo privat #4",
       "description": "",
       "url": null,
       "private": true,
@@ -63,22 +79,6 @@
       "pushedAt": "2026-11-29T07:36:58Z"
     },
     {
-      "name": "Repo privat #4",
-      "description": "",
-      "url": null,
-      "private": true,
-      "language": null,
-      "languageColor": null,
-      "stars": 0,
-      "forks": 0,
-      "openIssues": 0,
-      "openPRs": 1,
-      "commits30d": 149,
-      "ci": "none",
-      "health": "active",
-      "pushedAt": "2026-11-26T09:55:07Z"
-    },
-    {
       "name": "Repo privat #5",
       "description": "",
       "url": null,
@@ -89,7 +89,7 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 0,
-      "commits30d": 53,
+      "commits30d": 44,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-11-20T01:59:04Z"
@@ -430,9 +430,9 @@
       "rank": 2,
       "name": "Nyoman Kesuma",
       "avatar": "https://github.com/nyomankesuma.png?size=48",
-      "qualifying": 42,
-      "additions": 8842,
-      "commits": 53,
+      "qualifying": 34,
+      "additions": 6360,
+      "commits": 44,
       "fixes": 7,
       "repos": 1
     },
@@ -441,7 +441,7 @@
       "name": "gardian-stack",
       "avatar": "https://github.com/gardian-stack.png?size=48",
       "qualifying": 19,
-      "additions": 4746,
+      "additions": 4636,
       "commits": 29,
       "fixes": 4,
       "repos": 1
@@ -458,6 +458,16 @@
     },
     {
       "rank": 5,
+      "name": "it programmer",
+      "avatar": "https://github.com/programerunitama.png?size=48",
+      "qualifying": 2,
+      "additions": 2564,
+      "commits": 3,
+      "fixes": 1,
+      "repos": 1
+    },
+    {
+      "rank": 6,
       "name": "ryumada",
       "avatar": null,
       "qualifying": 1,
@@ -467,7 +477,7 @@
       "repos": 1
     },
     {
-      "rank": 6,
+      "rank": 7,
       "name": "Programmer USM",
       "avatar": "https://github.com/Programmer-USM.png?size=48",
       "qualifying": 1,
