@@ -1,6 +1,6 @@
 {
   "org": "Unitama-Sari-Mas",
-  "generatedAt": "2026-12-04T07:57:47.848Z",
+  "generatedAt": "2026-12-04T20:53:45.451Z",
   "includePrivate": true,
   "leaderDays": 30,
   "leaderMinAdditions": 20,
@@ -8,7 +8,7 @@
     "repos": 25,
     "active": 10,
     "stale": 15,
-    "commits30d": 321,
+    "commits30d": 295,
     "openIssues": 0,
     "openPRs": 4,
     "ciFailing": 0
@@ -24,11 +24,11 @@
       "stars": 0,
       "forks": 0,
       "openIssues": 0,
-      "openPRs": 1,
-      "commits30d": 156,
+      "openPRs": 0,
+      "commits30d": 24,
       "ci": "none",
       "health": "active",
-      "pushedAt": "2026-12-04T03:58:36Z"
+      "pushedAt": "2026-12-04T11:06:06Z"
     },
     {
       "name": "Repo privat #2",
@@ -41,13 +41,29 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 0,
-      "commits30d": 11,
+      "commits30d": 13,
       "ci": "none",
       "health": "active",
-      "pushedAt": "2026-12-03T11:05:48Z"
+      "pushedAt": "2026-12-04T08:11:23Z"
     },
     {
       "name": "Repo privat #3",
+      "description": "",
+      "url": null,
+      "private": true,
+      "language": null,
+      "languageColor": null,
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "openPRs": 1,
+      "commits30d": 152,
+      "ci": "none",
+      "health": "active",
+      "pushedAt": "2026-12-04T03:58:36Z"
+    },
+    {
+      "name": "Repo privat #4",
       "description": "",
       "url": null,
       "private": true,
@@ -61,22 +77,6 @@
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-12-03T09:02:16Z"
-    },
-    {
-      "name": "Repo privat #4",
-      "description": "",
-      "url": null,
-      "private": true,
-      "language": null,
-      "languageColor": null,
-      "stars": 0,
-      "forks": 0,
-      "openIssues": 0,
-      "openPRs": 0,
-      "commits30d": 28,
-      "ci": "none",
-      "health": "active",
-      "pushedAt": "2026-12-03T03:48:33Z"
     },
     {
       "name": "Repo privat #5",
@@ -105,7 +105,7 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 3,
-      "commits30d": 121,
+      "commits30d": 101,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-11-29T07:36:58Z"
@@ -420,19 +420,19 @@
       "rank": 1,
       "name": "Scaven",
       "avatar": "https://github.com/Devastator-19.png?size=48",
-      "qualifying": 44,
-      "additions": 21167,
-      "commits": 95,
-      "fixes": 36,
+      "qualifying": 32,
+      "additions": 19635,
+      "commits": 77,
+      "fixes": 33,
       "repos": 3
     },
     {
       "rank": 2,
       "name": "Nyoman Kesuma",
       "avatar": "https://github.com/nyomankesuma.png?size=48",
-      "qualifying": 26,
-      "additions": 6545,
-      "commits": 28,
+      "qualifying": 22,
+      "additions": 6237,
+      "commits": 24,
       "fixes": 0,
       "repos": 1
     },
@@ -450,11 +450,11 @@
       "rank": 4,
       "name": "Aep Abrag",
       "avatar": "https://github.com/abrag75.png?size=48",
-      "qualifying": 14,
-      "additions": 16158,
-      "commits": 48,
+      "qualifying": 13,
+      "additions": 11475,
+      "commits": 47,
       "fixes": 32,
-      "repos": 1
+      "repos": 2
     },
     {
       "rank": 5,
