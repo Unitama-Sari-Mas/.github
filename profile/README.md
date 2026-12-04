@@ -32,22 +32,22 @@ Tim engineering PT. Unitama Sarimas (USM) membangun dan merawat sistem internal:
 ## 📡 Status repo (real-time)
 
 <!--MONITOR:START-->
-**25** repo · **10** aktif · **348** commit (30 hari) · **0** issue terbuka · **4** PR terbuka
+**25** repo · **10** aktif · **321** commit (30 hari) · **0** issue terbuka · **4** PR terbuka
 
 | Repo | Bahasa | Commit 30h | Issue | PR | CI | Status |
 |---|---|---:|---:|---:|:---:|---|
-| 🔒 Repo privat #3 | — | 152 | 0 | 1 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #6 | — | 141 | 0 | 3 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #1 | — | 45 | 0 | 0 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #2 | — | 5 | 0 | 0 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #1 | — | 156 | 0 | 1 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #6 | — | 121 | 0 | 3 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #4 | — | 28 | 0 | 0 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #2 | — | 11 | 0 | 0 | ➖ | 🟢 Aktif |
 | 🔒 Repo privat #9 | — | 3 | 0 | 0 | ➖ | 🟢 Aktif |
 | 🔒 Repo privat #5 | — | 1 | 0 | 0 | ➖ | 🟢 Aktif |
 | 🔒 Repo privat #7 | — | 1 | 0 | 0 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #4 | — | 0 | 0 | 0 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #3 | — | 0 | 0 | 0 | ➖ | 🟢 Aktif |
 | 🔒 Repo privat #8 | — | 0 | 0 | 0 | ➖ | 🟢 Aktif |
 | 🔒 Repo privat #10 | — | 0 | 0 | 0 | ➖ | 🟢 Aktif |
 
-<sub>Diperbarui otomatis 3 Des 2026, 14.27 WIB · <a href="https://unitama-sari-mas.github.io/.github/">buka dashboard lengkap</a></sub>
+<sub>Diperbarui otomatis 4 Des 2026, 14.57 WIB · <a href="https://unitama-sari-mas.github.io/.github/">buka dashboard lengkap</a></sub>
 <!--MONITOR:END-->
 
 ## 🏆 Kontributor rajin
@@ -55,11 +55,11 @@ Tim engineering PT. Unitama Sarimas (USM) membangun dan merawat sistem internal:
 <!--LEADER:START-->
 | # | Kontributor | Fitur / perubahan besar | Baris ditambah |
 |:-:|---|---:|---:|
-| 🥇 | Scaven | 50 | 22.501 |
-| 🥈 | Nyoman Kesuma | 36 | 7.893 |
-| 🥉 | gardian-stack | 17 | 4.560 |
+| 🥇 | Scaven | 44 | 21.167 |
+| 🥈 | Nyoman Kesuma | 26 | 6.545 |
+| 🥉 | gardian-stack | 16 | 4.138 |
 | 4 | Aep Abrag | 14 | 16.158 |
-| 5 | it programmer | 2 | 2.564 |
+| 5 | it programmer | 3 | 4.082 |
 
 <sub>30 hari terakhir. Hanya commit fitur dan perubahan besar (minimal 20 baris); perbaikan bug, revert, merge, dan commit kecil tidak dihitung.</sub>
 <!--LEADER:END-->
