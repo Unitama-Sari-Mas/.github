@@ -32,12 +32,12 @@ Tim engineering PT. Unitama Sarimas (USM) membangun dan merawat sistem internal:
 ## 📡 Status repo (real-time)
 
 <!--MONITOR:START-->
-**25** repo · **10** aktif · **289** commit (30 hari) · **0** issue terbuka · **4** PR terbuka
+**25** repo · **10** aktif · **278** commit (30 hari) · **0** issue terbuka · **4** PR terbuka
 
 | Repo | Bahasa | Commit 30h | Issue | PR | CI | Status |
 |---|---|---:|---:|---:|:---:|---|
-| 🔒 Repo privat #3 | — | 150 | 0 | 1 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #6 | — | 97 | 0 | 3 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #3 | — | 147 | 0 | 1 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #6 | — | 89 | 0 | 3 | ➖ | 🟢 Aktif |
 | 🔒 Repo privat #1 | — | 24 | 0 | 0 | ➖ | 🟢 Aktif |
 | 🔒 Repo privat #2 | — | 13 | 0 | 0 | ➖ | 🟢 Aktif |
 | 🔒 Repo privat #9 | — | 3 | 0 | 0 | ➖ | 🟢 Aktif |
@@ -47,7 +47,7 @@ Tim engineering PT. Unitama Sarimas (USM) membangun dan merawat sistem internal:
 | 🔒 Repo privat #8 | — | 0 | 0 | 0 | ➖ | 🟢 Aktif |
 | 🔒 Repo privat #10 | — | 0 | 0 | 0 | ➖ | 🟢 Aktif |
 
-<sub>Diperbarui otomatis 5 Des 2026, 14.51 WIB · <a href="https://unitama-sari-mas.github.io/.github/">buka dashboard lengkap</a></sub>
+<sub>Diperbarui otomatis 6 Des 2026, 03.32 WIB · <a href="https://unitama-sari-mas.github.io/.github/">buka dashboard lengkap</a></sub>
 <!--MONITOR:END-->
 
 ## 🏆 Kontributor rajin
@@ -55,9 +55,9 @@ Tim engineering PT. Unitama Sarimas (USM) membangun dan merawat sistem internal:
 <!--LEADER:START-->
 | # | Kontributor | Fitur / perubahan besar | Baris ditambah |
 |:-:|---|---:|---:|
-| 🥇 | Scaven | 30 | 19.554 |
+| 🥇 | Scaven | 29 | 19.520 |
 | 🥈 | Nyoman Kesuma | 22 | 6.237 |
-| 🥉 | gardian-stack | 16 | 4.138 |
+| 🥉 | gardian-stack | 15 | 3.694 |
 | 4 | Aep Abrag | 13 | 11.475 |
 | 5 | it programmer | 3 | 4.082 |
 
