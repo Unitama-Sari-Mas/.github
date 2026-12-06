@@ -1,6 +1,6 @@
 {
   "org": "Unitama-Sari-Mas",
-  "generatedAt": "2026-12-05T20:32:11.376Z",
+  "generatedAt": "2026-12-06T07:38:01.307Z",
   "includePrivate": true,
   "leaderDays": 30,
   "leaderMinAdditions": 20,
@@ -8,7 +8,7 @@
     "repos": 25,
     "active": 10,
     "stale": 15,
-    "commits30d": 278,
+    "commits30d": 262,
     "openIssues": 0,
     "openPRs": 4,
     "ciFailing": 0
@@ -25,10 +25,10 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 0,
-      "commits30d": 24,
+      "commits30d": 19,
       "ci": "none",
       "health": "active",
-      "pushedAt": "2026-12-04T11:06:06Z"
+      "pushedAt": "2026-12-06T03:37:26Z"
     },
     {
       "name": "Repo privat #2",
@@ -57,7 +57,7 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 1,
-      "commits30d": 147,
+      "commits30d": 141,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-12-04T03:58:36Z"
@@ -105,7 +105,7 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 3,
-      "commits30d": 89,
+      "commits30d": 84,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-11-29T07:36:58Z"
@@ -420,19 +420,19 @@
       "rank": 1,
       "name": "Scaven",
       "avatar": "https://github.com/Devastator-19.png?size=48",
-      "qualifying": 29,
-      "additions": 19520,
-      "commits": 68,
-      "fixes": 30,
+      "qualifying": 28,
+      "additions": 19316,
+      "commits": 66,
+      "fixes": 29,
       "repos": 3
     },
     {
       "rank": 2,
       "name": "Nyoman Kesuma",
       "avatar": "https://github.com/nyomankesuma.png?size=48",
-      "qualifying": 22,
-      "additions": 6237,
-      "commits": 24,
+      "qualifying": 18,
+      "additions": 3931,
+      "commits": 19,
       "fixes": 0,
       "repos": 1
     },
@@ -442,18 +442,18 @@
       "avatar": "https://github.com/gardian-stack.png?size=48",
       "qualifying": 15,
       "additions": 3694,
-      "commits": 23,
-      "fixes": 4,
+      "commits": 22,
+      "fixes": 3,
       "repos": 1
     },
     {
       "rank": 4,
       "name": "Aep Abrag",
       "avatar": "https://github.com/abrag75.png?size=48",
-      "qualifying": 13,
-      "additions": 11475,
-      "commits": 46,
-      "fixes": 32,
+      "qualifying": 12,
+      "additions": 10900,
+      "commits": 44,
+      "fixes": 31,
       "repos": 2
     },
     {
