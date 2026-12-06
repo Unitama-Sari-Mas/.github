@@ -1,6 +1,6 @@
 {
   "org": "Unitama-Sari-Mas",
-  "generatedAt": "2026-12-06T07:38:01.307Z",
+  "generatedAt": "2026-12-06T20:34:36.280Z",
   "includePrivate": true,
   "leaderDays": 30,
   "leaderMinAdditions": 20,
@@ -8,7 +8,7 @@
     "repos": 25,
     "active": 10,
     "stale": 15,
-    "commits30d": 262,
+    "commits30d": 253,
     "openIssues": 0,
     "openPRs": 4,
     "ciFailing": 0
@@ -25,7 +25,7 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 0,
-      "commits30d": 19,
+      "commits30d": 18,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-12-06T03:37:26Z"
@@ -57,7 +57,7 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 1,
-      "commits30d": 141,
+      "commits30d": 135,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-12-04T03:58:36Z"
@@ -105,7 +105,7 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 3,
-      "commits30d": 84,
+      "commits30d": 82,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-11-29T07:36:58Z"
@@ -422,17 +422,17 @@
       "avatar": "https://github.com/Devastator-19.png?size=48",
       "qualifying": 28,
       "additions": 19316,
-      "commits": 66,
-      "fixes": 29,
+      "commits": 65,
+      "fixes": 28,
       "repos": 3
     },
     {
       "rank": 2,
       "name": "Nyoman Kesuma",
       "avatar": "https://github.com/nyomankesuma.png?size=48",
-      "qualifying": 18,
-      "additions": 3931,
-      "commits": 19,
+      "qualifying": 17,
+      "additions": 3900,
+      "commits": 18,
       "fixes": 0,
       "repos": 1
     },
@@ -452,8 +452,8 @@
       "avatar": "https://github.com/abrag75.png?size=48",
       "qualifying": 12,
       "additions": 10900,
-      "commits": 44,
-      "fixes": 31,
+      "commits": 41,
+      "fixes": 28,
       "repos": 2
     },
     {
