@@ -1,6 +1,6 @@
 {
   "org": "Unitama-Sari-Mas",
-  "generatedAt": "2026-12-06T20:34:36.280Z",
+  "generatedAt": "2026-12-07T08:18:07.939Z",
   "includePrivate": true,
   "leaderDays": 30,
   "leaderMinAdditions": 20,
@@ -8,7 +8,7 @@
     "repos": 25,
     "active": 10,
     "stale": 15,
-    "commits30d": 253,
+    "commits30d": 261,
     "openIssues": 0,
     "openPRs": 4,
     "ciFailing": 0
@@ -24,14 +24,46 @@
       "stars": 0,
       "forks": 0,
       "openIssues": 0,
+      "openPRs": 3,
+      "commits30d": 89,
+      "ci": "none",
+      "health": "active",
+      "pushedAt": "2026-12-07T03:26:21Z"
+    },
+    {
+      "name": "Repo privat #2",
+      "description": "",
+      "url": null,
+      "private": true,
+      "language": null,
+      "languageColor": null,
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
       "openPRs": 0,
-      "commits30d": 18,
+      "commits30d": 2,
+      "ci": "none",
+      "health": "active",
+      "pushedAt": "2026-12-07T01:49:42Z"
+    },
+    {
+      "name": "Repo privat #3",
+      "description": "",
+      "url": null,
+      "private": true,
+      "language": null,
+      "languageColor": null,
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "openPRs": 0,
+      "commits30d": 17,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-12-06T03:37:26Z"
     },
     {
-      "name": "Repo privat #2",
+      "name": "Repo privat #4",
       "description": "",
       "url": null,
       "private": true,
@@ -47,7 +79,7 @@
       "pushedAt": "2026-12-04T08:11:23Z"
     },
     {
-      "name": "Repo privat #3",
+      "name": "Repo privat #5",
       "description": "",
       "url": null,
       "private": true,
@@ -63,7 +95,7 @@
       "pushedAt": "2026-12-04T03:58:36Z"
     },
     {
-      "name": "Repo privat #4",
+      "name": "Repo privat #6",
       "description": "",
       "url": null,
       "private": true,
@@ -79,7 +111,7 @@
       "pushedAt": "2026-12-03T09:02:16Z"
     },
     {
-      "name": "Repo privat #5",
+      "name": "Repo privat #7",
       "description": "",
       "url": null,
       "private": true,
@@ -95,23 +127,7 @@
       "pushedAt": "2026-11-30T03:04:21Z"
     },
     {
-      "name": "Repo privat #6",
-      "description": "",
-      "url": null,
-      "private": true,
-      "language": null,
-      "languageColor": null,
-      "stars": 0,
-      "forks": 0,
-      "openIssues": 0,
-      "openPRs": 3,
-      "commits30d": 82,
-      "ci": "none",
-      "health": "active",
-      "pushedAt": "2026-11-29T07:36:58Z"
-    },
-    {
-      "name": "Repo privat #7",
+      "name": "Repo privat #8",
       "description": "",
       "url": null,
       "private": true,
@@ -125,22 +141,6 @@
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-11-16T08:20:29Z"
-    },
-    {
-      "name": "Repo privat #8",
-      "description": "",
-      "url": null,
-      "private": true,
-      "language": null,
-      "languageColor": null,
-      "stars": 0,
-      "forks": 0,
-      "openIssues": 0,
-      "openPRs": 0,
-      "commits30d": 0,
-      "ci": "none",
-      "health": "active",
-      "pushedAt": "2026-11-15T13:23:37Z"
     },
     {
       "name": "Repo privat #9",
@@ -420,19 +420,19 @@
       "rank": 1,
       "name": "Scaven",
       "avatar": "https://github.com/Devastator-19.png?size=48",
-      "qualifying": 28,
-      "additions": 19316,
-      "commits": 65,
-      "fixes": 28,
+      "qualifying": 29,
+      "additions": 19937,
+      "commits": 69,
+      "fixes": 31,
       "repos": 3
     },
     {
       "rank": 2,
       "name": "Nyoman Kesuma",
       "avatar": "https://github.com/nyomankesuma.png?size=48",
-      "qualifying": 17,
-      "additions": 3900,
-      "commits": 18,
+      "qualifying": 16,
+      "additions": 3840,
+      "commits": 17,
       "fixes": 0,
       "repos": 1
     },
@@ -450,11 +450,11 @@
       "rank": 4,
       "name": "Aep Abrag",
       "avatar": "https://github.com/abrag75.png?size=48",
-      "qualifying": 12,
-      "additions": 10900,
-      "commits": 41,
+      "qualifying": 13,
+      "additions": 11905,
+      "commits": 42,
       "fixes": 28,
-      "repos": 2
+      "repos": 3
     },
     {
       "rank": 5,
