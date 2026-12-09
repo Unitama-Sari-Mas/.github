@@ -1,6 +1,6 @@
 {
   "org": "Unitama-Sari-Mas",
-  "generatedAt": "2026-12-08T18:32:05.144Z",
+  "generatedAt": "2026-12-09T11:28:07.118Z",
   "includePrivate": true,
   "leaderDays": 30,
   "leaderMinAdditions": 20,
@@ -8,7 +8,7 @@
     "repos": 25,
     "active": 10,
     "stale": 15,
-    "commits30d": 259,
+    "commits30d": 239,
     "openIssues": 0,
     "openPRs": 4,
     "ciFailing": 0
@@ -25,10 +25,10 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 0,
-      "commits30d": 18,
+      "commits30d": 11,
       "ci": "none",
       "health": "active",
-      "pushedAt": "2026-12-08T14:52:13Z"
+      "pushedAt": "2026-12-09T09:25:44Z"
     },
     {
       "name": "Repo privat #2",
@@ -40,11 +40,11 @@
       "stars": 0,
       "forks": 0,
       "openIssues": 0,
-      "openPRs": 0,
-      "commits30d": 13,
+      "openPRs": 1,
+      "commits30d": 125,
       "ci": "none",
       "health": "active",
-      "pushedAt": "2026-12-08T08:47:48Z"
+      "pushedAt": "2026-12-09T07:23:06Z"
     },
     {
       "name": "Repo privat #3",
@@ -56,14 +56,30 @@
       "stars": 0,
       "forks": 0,
       "openIssues": 0,
+      "openPRs": 0,
+      "commits30d": 16,
+      "ci": "none",
+      "health": "active",
+      "pushedAt": "2026-12-09T06:42:42Z"
+    },
+    {
+      "name": "Repo privat #4",
+      "description": "",
+      "url": null,
+      "private": true,
+      "language": null,
+      "languageColor": null,
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
       "openPRs": 3,
-      "commits30d": 89,
+      "commits30d": 80,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-12-07T03:26:21Z"
     },
     {
-      "name": "Repo privat #4",
+      "name": "Repo privat #5",
       "description": "",
       "url": null,
       "private": true,
@@ -77,22 +93,6 @@
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-12-07T01:49:42Z"
-    },
-    {
-      "name": "Repo privat #5",
-      "description": "",
-      "url": null,
-      "private": true,
-      "language": null,
-      "languageColor": null,
-      "stars": 0,
-      "forks": 0,
-      "openIssues": 0,
-      "openPRs": 1,
-      "commits30d": 132,
-      "ci": "none",
-      "health": "active",
-      "pushedAt": "2026-12-04T03:58:36Z"
     },
     {
       "name": "Repo privat #6",
@@ -420,19 +420,19 @@
       "rank": 1,
       "name": "Scaven",
       "avatar": "https://github.com/Devastator-19.png?size=48",
-      "qualifying": 29,
-      "additions": 19937,
-      "commits": 69,
-      "fixes": 31,
+      "qualifying": 22,
+      "additions": 17573,
+      "commits": 60,
+      "fixes": 29,
       "repos": 3
     },
     {
       "rank": 2,
       "name": "Nyoman Kesuma",
       "avatar": "https://github.com/nyomankesuma.png?size=48",
-      "qualifying": 17,
-      "additions": 5484,
-      "commits": 18,
+      "qualifying": 15,
+      "additions": 5380,
+      "commits": 16,
       "fixes": 0,
       "repos": 1
     },
@@ -442,17 +442,17 @@
       "avatar": "https://github.com/abrag75.png?size=48",
       "qualifying": 13,
       "additions": 11905,
-      "commits": 42,
-      "fixes": 28,
+      "commits": 39,
+      "fixes": 25,
       "repos": 3
     },
     {
       "rank": 4,
       "name": "gardian-stack",
       "avatar": "https://github.com/gardian-stack.png?size=48",
-      "qualifying": 13,
-      "additions": 2870,
-      "commits": 20,
+      "qualifying": 12,
+      "additions": 2428,
+      "commits": 18,
       "fixes": 3,
       "repos": 1
     },
