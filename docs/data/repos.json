@@ -1,6 +1,6 @@
 {
   "org": "Unitama-Sari-Mas",
-  "generatedAt": "2026-12-13T04:30:36.970Z",
+  "generatedAt": "2026-12-13T21:42:14.894Z",
   "includePrivate": true,
   "leaderDays": 30,
   "leaderMinAdditions": 20,
@@ -8,7 +8,7 @@
     "repos": 26,
     "active": 11,
     "stale": 15,
-    "commits30d": 290,
+    "commits30d": 279,
     "openIssues": 0,
     "openPRs": 4,
     "ciFailing": 0
@@ -41,7 +41,7 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 1,
-      "commits30d": 151,
+      "commits30d": 142,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-12-12T08:38:37Z"
@@ -57,7 +57,7 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 0,
-      "commits30d": 30,
+      "commits30d": 28,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-12-11T08:12:48Z"
@@ -436,9 +436,9 @@
       "rank": 1,
       "name": "Scaven",
       "avatar": "https://github.com/Devastator-19.png?size=48",
-      "qualifying": 51,
-      "additions": 46669,
-      "commits": 81,
+      "qualifying": 49,
+      "additions": 46247,
+      "commits": 79,
       "fixes": 18,
       "repos": 5
     },
@@ -476,9 +476,9 @@
       "rank": 5,
       "name": "gardian-stack",
       "avatar": "https://github.com/gardian-stack.png?size=48",
-      "qualifying": 8,
-      "additions": 2026,
-      "commits": 12,
+      "qualifying": 6,
+      "additions": 676,
+      "commits": 10,
       "fixes": 2,
       "repos": 1
     },
