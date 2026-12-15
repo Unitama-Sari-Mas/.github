@@ -1,6 +1,6 @@
 {
   "org": "Unitama-Sari-Mas",
-  "generatedAt": "2026-12-14T14:11:34.841Z",
+  "generatedAt": "2026-12-15T13:58:16.713Z",
   "includePrivate": true,
   "leaderDays": 30,
   "leaderMinAdditions": 20,
@@ -8,7 +8,7 @@
     "repos": 26,
     "active": 11,
     "stale": 15,
-    "commits30d": 273,
+    "commits30d": 270,
     "openIssues": 0,
     "openPRs": 4,
     "ciFailing": 0
@@ -25,13 +25,45 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 1,
-      "commits30d": 136,
+      "commits30d": 141,
       "ci": "none",
       "health": "active",
-      "pushedAt": "2026-12-14T01:54:12Z"
+      "pushedAt": "2026-12-15T07:56:08Z"
     },
     {
       "name": "Repo privat #2",
+      "description": "",
+      "url": null,
+      "private": true,
+      "language": null,
+      "languageColor": null,
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "openPRs": 0,
+      "commits30d": 11,
+      "ci": "none",
+      "health": "active",
+      "pushedAt": "2026-12-15T04:34:18Z"
+    },
+    {
+      "name": "Repo privat #3",
+      "description": "",
+      "url": null,
+      "private": true,
+      "language": null,
+      "languageColor": null,
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "openPRs": 3,
+      "commits30d": 62,
+      "ci": "none",
+      "health": "active",
+      "pushedAt": "2026-12-15T02:30:10Z"
+    },
+    {
+      "name": "Repo privat #4",
       "description": "",
       "url": null,
       "private": true,
@@ -47,7 +79,7 @@
       "pushedAt": "2026-12-12T17:06:24Z"
     },
     {
-      "name": "Repo privat #3",
+      "name": "Repo privat #5",
       "description": "",
       "url": null,
       "private": true,
@@ -63,7 +95,7 @@
       "pushedAt": "2026-12-11T08:12:48Z"
     },
     {
-      "name": "Repo privat #4",
+      "name": "Repo privat #6",
       "description": "",
       "url": null,
       "private": true,
@@ -73,29 +105,13 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 0,
-      "commits30d": 11,
-      "ci": "none",
-      "health": "active",
-      "pushedAt": "2026-12-11T06:10:04Z"
-    },
-    {
-      "name": "Repo privat #5",
-      "description": "",
-      "url": null,
-      "private": true,
-      "language": null,
-      "languageColor": null,
-      "stars": 0,
-      "forks": 0,
-      "openIssues": 0,
-      "openPRs": 0,
-      "commits30d": 15,
+      "commits30d": 6,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-12-11T03:41:56Z"
     },
     {
-      "name": "Repo privat #6",
+      "name": "Repo privat #7",
       "description": "",
       "url": null,
       "private": true,
@@ -111,7 +127,7 @@
       "pushedAt": "2026-12-11T02:47:08Z"
     },
     {
-      "name": "Repo privat #7",
+      "name": "Repo privat #8",
       "description": "",
       "url": null,
       "private": true,
@@ -125,22 +141,6 @@
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-12-10T08:39:03Z"
-    },
-    {
-      "name": "Repo privat #8",
-      "description": "",
-      "url": null,
-      "private": true,
-      "language": null,
-      "languageColor": null,
-      "stars": 0,
-      "forks": 0,
-      "openIssues": 0,
-      "openPRs": 3,
-      "commits30d": 61,
-      "ci": "none",
-      "health": "active",
-      "pushedAt": "2026-12-10T08:28:42Z"
     },
     {
       "name": "Repo privat #9",
@@ -436,10 +436,10 @@
       "rank": 1,
       "name": "Scaven",
       "avatar": "https://github.com/Devastator-19.png?size=48",
-      "qualifying": 49,
-      "additions": 46247,
-      "commits": 79,
-      "fixes": 18,
+      "qualifying": 44,
+      "additions": 29009,
+      "commits": 76,
+      "fixes": 19,
       "repos": 5
     },
     {
@@ -458,8 +458,8 @@
       "avatar": "https://github.com/abrag75.png?size=48",
       "qualifying": 15,
       "additions": 13341,
-      "commits": 37,
-      "fixes": 21,
+      "commits": 36,
+      "fixes": 20,
       "repos": 3
     },
     {
@@ -488,16 +488,6 @@
       "avatar": null,
       "qualifying": 1,
       "additions": 22695,
-      "commits": 1,
-      "fixes": 0,
-      "repos": 1
-    },
-    {
-      "rank": 7,
-      "name": "Programmer USM",
-      "avatar": "https://github.com/Programmer-USM.png?size=48",
-      "qualifying": 1,
-      "additions": 32,
       "commits": 1,
       "fixes": 0,
       "repos": 1
