@@ -32,22 +32,22 @@ Tim engineering PT. Unitama Sarimas (USM) membangun dan merawat sistem internal:
 ## 📡 Status repo (real-time)
 
 <!--MONITOR:START-->
-**26** repo · **11** aktif · **270** commit (30 hari) · **0** issue terbuka · **4** PR terbuka
+**26** repo · **10** aktif · **275** commit (30 hari) · **0** issue terbuka · **4** PR terbuka
 
 | Repo | Bahasa | Commit 30h | Issue | PR | CI | Status |
 |---|---|---:|---:|---:|:---:|---|
-| 🔒 Repo privat #1 | — | 141 | 0 | 1 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #3 | — | 62 | 0 | 3 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #5 | — | 28 | 0 | 0 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #4 | — | 17 | 0 | 0 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #2 | — | 11 | 0 | 0 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #3 | — | 142 | 0 | 1 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #5 | — | 63 | 0 | 3 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #1 | — | 32 | 0 | 0 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #2 | — | 17 | 0 | 0 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #4 | — | 11 | 0 | 0 | ➖ | 🟢 Aktif |
 | 🔒 Repo privat #6 | — | 6 | 0 | 0 | ➖ | 🟢 Aktif |
 | 🔒 Repo privat #9 | — | 2 | 0 | 0 | ➖ | 🟢 Aktif |
 | 🔒 Repo privat #7 | — | 1 | 0 | 0 | ➖ | 🟢 Aktif |
 | 🔒 Repo privat #10 | — | 1 | 0 | 0 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #11 | — | 1 | 0 | 0 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #8 | — | 0 | 0 | 0 | ➖ | 🟢 Aktif |
 
-<sub>Diperbarui otomatis 15 Des 2026, 20.58 WIB · <a href="https://unitama-sari-mas.github.io/.github/">buka dashboard lengkap</a></sub>
+<sub>Diperbarui otomatis 16 Des 2026, 15.36 WIB · <a href="https://unitama-sari-mas.github.io/.github/">buka dashboard lengkap</a></sub>
 <!--MONITOR:END-->
 
 ## 🏆 Kontributor rajin
@@ -55,9 +55,9 @@ Tim engineering PT. Unitama Sarimas (USM) membangun dan merawat sistem internal:
 <!--LEADER:START-->
 | # | Kontributor | Fitur / perubahan besar | Baris ditambah |
 |:-:|---|---:|---:|
-| 🥇 | Scaven | 44 | 29.009 |
+| 🥇 | Scaven | 45 | 29.203 |
 | 🥈 | Nyoman Kesuma | 16 | 6.204 |
-| 🥉 | Aep Abrag | 15 | 13.341 |
+| 🥉 | Aep Abrag | 14 | 12.026 |
 | 4 | it programmer | 9 | 27.469 |
 | 5 | gardian-stack | 4 | 279 |
 
