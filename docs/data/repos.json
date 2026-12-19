@@ -1,6 +1,6 @@
 {
   "org": "Unitama-Sari-Mas",
-  "generatedAt": "2026-12-19T05:16:20.270Z",
+  "generatedAt": "2026-12-19T12:14:14.204Z",
   "includePrivate": true,
   "leaderDays": 30,
   "leaderMinAdditions": 20,
@@ -8,7 +8,7 @@
     "repos": 27,
     "active": 11,
     "stale": 15,
-    "commits30d": 249,
+    "commits30d": 232,
     "openIssues": 0,
     "openPRs": 4,
     "ciFailing": 0
@@ -25,7 +25,7 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 0,
-      "commits30d": 16,
+      "commits30d": 11,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-12-19T00:44:08Z"
@@ -57,7 +57,7 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 0,
-      "commits30d": 37,
+      "commits30d": 28,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-12-18T02:29:28Z"
@@ -121,7 +121,7 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 1,
-      "commits30d": 105,
+      "commits30d": 102,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-12-16T06:46:55Z"
@@ -452,24 +452,14 @@
       "rank": 1,
       "name": "Scaven",
       "avatar": "https://github.com/Devastator-19.png?size=48",
-      "qualifying": 40,
-      "additions": 26484,
-      "commits": 60,
+      "qualifying": 32,
+      "additions": 25496,
+      "commits": 51,
       "fixes": 14,
       "repos": 5
     },
     {
       "rank": 2,
-      "name": "Nyoman Kesuma",
-      "avatar": "https://github.com/nyomankesuma.png?size=48",
-      "qualifying": 15,
-      "additions": 6150,
-      "commits": 16,
-      "fixes": 0,
-      "repos": 1
-    },
-    {
-      "rank": 3,
       "name": "Aep Abrag",
       "avatar": "https://github.com/abrag75.png?size=48",
       "qualifying": 13,
@@ -479,13 +469,23 @@
       "repos": 3
     },
     {
-      "rank": 4,
+      "rank": 3,
       "name": "ariftsx",
       "avatar": "https://github.com/ariftsx.png?size=48",
       "qualifying": 11,
       "additions": 12876,
       "commits": 25,
       "fixes": 14,
+      "repos": 1
+    },
+    {
+      "rank": 4,
+      "name": "Nyoman Kesuma",
+      "avatar": "https://github.com/nyomankesuma.png?size=48",
+      "qualifying": 11,
+      "additions": 5629,
+      "commits": 11,
+      "fixes": 0,
       "repos": 1
     },
     {
@@ -514,7 +514,7 @@
       "avatar": "https://github.com/gardian-stack.png?size=48",
       "qualifying": 2,
       "additions": 212,
-      "commits": 3,
+      "commits": 2,
       "fixes": 0,
       "repos": 1
     }
