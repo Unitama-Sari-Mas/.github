@@ -32,22 +32,22 @@ Tim engineering PT. Unitama Sarimas (USM) membangun dan merawat sistem internal:
 ## 📡 Status repo (real-time)
 
 <!--MONITOR:START-->
-**29** repo · **12** aktif · **269** commit (30 hari) · **0** issue terbuka · **4** PR terbuka
+**30** repo · **13** aktif · **288** commit (30 hari) · **0** issue terbuka · **5** PR terbuka
 
 | Repo | Bahasa | Commit 30h | Issue | PR | CI | Status |
 |---|---|---:|---:|---:|:---:|---|
-| 🔒 Repo privat #4 | — | 95 | 0 | 1 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #5 | — | 44 | 0 | 0 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #10 | — | 35 | 0 | 3 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #1 | — | 31 | 0 | 0 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #9 | — | 28 | 0 | 0 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #8 | — | 13 | 0 | 0 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #6 | — | 11 | 0 | 0 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #3 | — | 6 | 0 | 0 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #2 | — | 4 | 0 | 0 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #7 | — | 1 | 0 | 0 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #5 | — | 90 | 0 | 1 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #6 | — | 44 | 0 | 0 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #11 | — | 32 | 0 | 3 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #3 | — | 31 | 0 | 0 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #10 | — | 28 | 0 | 0 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #2 | — | 27 | 0 | 0 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #9 | — | 13 | 0 | 0 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #7 | — | 11 | 0 | 0 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #1 | — | 6 | 0 | 1 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #4 | — | 4 | 0 | 0 | ➖ | 🟢 Aktif |
 
-<sub>Diperbarui otomatis 24 Des 2026, 05.59 WIB · <a href="https://unitama-sari-mas.github.io/.github/">buka dashboard lengkap</a></sub>
+<sub>Diperbarui otomatis 24 Des 2026, 13.09 WIB · <a href="https://unitama-sari-mas.github.io/.github/">buka dashboard lengkap</a></sub>
 <!--MONITOR:END-->
 
 ## 🏆 Kontributor rajin
@@ -55,9 +55,9 @@ Tim engineering PT. Unitama Sarimas (USM) membangun dan merawat sistem internal:
 <!--LEADER:START-->
 | # | Kontributor | Fitur / perubahan besar | Baris ditambah |
 |:-:|---|---:|---:|
-| 🥇 | Scaven | 31 | 25.474 |
-| 🥈 | Nyoman Kesuma | 29 | 12.304 |
-| 🥉 | Aep Abrag | 18 | 18.104 |
+| 🥇 | Nyoman Kesuma | 29 | 12.304 |
+| 🥈 | Scaven | 28 | 24.995 |
+| 🥉 | Aep Abrag | 24 | 47.004 |
 | 4 | ariftsx | 17 | 17.443 |
 | 5 | it programmer | 9 | 27.469 |
 

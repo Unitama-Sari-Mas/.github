@@ -1,21 +1,53 @@
 {
   "org": "Unitama-Sari-Mas",
-  "generatedAt": "2026-12-23T22:59:17.704Z",
+  "generatedAt": "2026-12-24T06:09:43.135Z",
   "includePrivate": true,
   "leaderDays": 30,
   "leaderMinAdditions": 20,
   "totals": {
-    "repos": 29,
-    "active": 12,
+    "repos": 30,
+    "active": 13,
     "stale": 15,
-    "commits30d": 269,
+    "commits30d": 288,
     "openIssues": 0,
-    "openPRs": 4,
+    "openPRs": 5,
     "ciFailing": 0
   },
   "repos": [
     {
       "name": "Repo privat #1",
+      "description": "",
+      "url": null,
+      "private": true,
+      "language": null,
+      "languageColor": null,
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "openPRs": 1,
+      "commits30d": 6,
+      "ci": "none",
+      "health": "active",
+      "pushedAt": "2026-12-24T05:01:45Z"
+    },
+    {
+      "name": "Repo privat #2",
+      "description": "",
+      "url": null,
+      "private": true,
+      "language": null,
+      "languageColor": null,
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "openPRs": 0,
+      "commits30d": 27,
+      "ci": "none",
+      "health": "active",
+      "pushedAt": "2026-12-24T03:43:45Z"
+    },
+    {
+      "name": "Repo privat #3",
       "description": "",
       "url": null,
       "private": true,
@@ -31,7 +63,7 @@
       "pushedAt": "2026-12-23T07:15:19Z"
     },
     {
-      "name": "Repo privat #2",
+      "name": "Repo privat #4",
       "description": "",
       "url": null,
       "private": true,
@@ -47,23 +79,7 @@
       "pushedAt": "2026-12-23T07:05:28Z"
     },
     {
-      "name": "Repo privat #3",
-      "description": "",
-      "url": null,
-      "private": true,
-      "language": null,
-      "languageColor": null,
-      "stars": 0,
-      "forks": 0,
-      "openIssues": 0,
-      "openPRs": 0,
-      "commits30d": 6,
-      "ci": "none",
-      "health": "active",
-      "pushedAt": "2026-12-23T03:04:00Z"
-    },
-    {
-      "name": "Repo privat #4",
+      "name": "Repo privat #5",
       "description": "",
       "url": null,
       "private": true,
@@ -73,13 +89,13 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 1,
-      "commits30d": 95,
+      "commits30d": 90,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-12-23T02:27:22Z"
     },
     {
-      "name": "Repo privat #5",
+      "name": "Repo privat #6",
       "description": "",
       "url": null,
       "private": true,
@@ -95,7 +111,7 @@
       "pushedAt": "2026-12-23T01:22:04Z"
     },
     {
-      "name": "Repo privat #6",
+      "name": "Repo privat #7",
       "description": "",
       "url": null,
       "private": true,
@@ -111,7 +127,7 @@
       "pushedAt": "2026-12-22T12:41:02Z"
     },
     {
-      "name": "Repo privat #7",
+      "name": "Repo privat #8",
       "description": "",
       "url": null,
       "private": true,
@@ -127,7 +143,7 @@
       "pushedAt": "2026-12-22T09:19:06Z"
     },
     {
-      "name": "Repo privat #8",
+      "name": "Repo privat #9",
       "description": "",
       "url": null,
       "private": true,
@@ -143,7 +159,7 @@
       "pushedAt": "2026-12-22T06:09:46Z"
     },
     {
-      "name": "Repo privat #9",
+      "name": "Repo privat #10",
       "description": "",
       "url": null,
       "private": true,
@@ -159,7 +175,7 @@
       "pushedAt": "2026-12-18T02:29:28Z"
     },
     {
-      "name": "Repo privat #10",
+      "name": "Repo privat #11",
       "description": "",
       "url": null,
       "private": true,
@@ -169,13 +185,13 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 3,
-      "commits30d": 35,
+      "commits30d": 32,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-12-18T01:38:14Z"
     },
     {
-      "name": "Repo privat #11",
+      "name": "Repo privat #12",
       "description": "",
       "url": null,
       "private": true,
@@ -191,7 +207,7 @@
       "pushedAt": "2026-12-10T08:39:03Z"
     },
     {
-      "name": "Repo privat #12",
+      "name": "Repo privat #13",
       "description": "",
       "url": null,
       "private": true,
@@ -207,7 +223,7 @@
       "pushedAt": "2026-11-30T03:04:21Z"
     },
     {
-      "name": "Repo privat #13",
+      "name": "Repo privat #14",
       "description": "",
       "url": null,
       "private": true,
@@ -223,7 +239,7 @@
       "pushedAt": "2026-11-16T08:20:29Z"
     },
     {
-      "name": "Repo privat #14",
+      "name": "Repo privat #15",
       "description": "",
       "url": null,
       "private": true,
@@ -239,7 +255,7 @@
       "pushedAt": "2026-11-16T08:00:10Z"
     },
     {
-      "name": "Repo privat #15",
+      "name": "Repo privat #16",
       "description": "",
       "url": null,
       "private": true,
@@ -255,7 +271,7 @@
       "pushedAt": "2026-08-05T03:32:34Z"
     },
     {
-      "name": "Repo privat #16",
+      "name": "Repo privat #17",
       "description": "",
       "url": null,
       "private": true,
@@ -271,7 +287,7 @@
       "pushedAt": "2026-07-31T04:26:56Z"
     },
     {
-      "name": "Repo privat #17",
+      "name": "Repo privat #18",
       "description": "",
       "url": null,
       "private": true,
@@ -287,7 +303,7 @@
       "pushedAt": "2026-06-26T06:00:20Z"
     },
     {
-      "name": "Repo privat #18",
+      "name": "Repo privat #19",
       "description": "",
       "url": null,
       "private": true,
@@ -303,7 +319,7 @@
       "pushedAt": "2026-06-05T09:18:33Z"
     },
     {
-      "name": "Repo privat #19",
+      "name": "Repo privat #20",
       "description": "",
       "url": null,
       "private": true,
@@ -319,7 +335,7 @@
       "pushedAt": "2026-06-05T04:33:10Z"
     },
     {
-      "name": "Repo privat #20",
+      "name": "Repo privat #21",
       "description": "",
       "url": null,
       "private": true,
@@ -335,7 +351,7 @@
       "pushedAt": "2026-05-29T03:41:02Z"
     },
     {
-      "name": "Repo privat #21",
+      "name": "Repo privat #22",
       "description": "",
       "url": null,
       "private": true,
@@ -351,7 +367,7 @@
       "pushedAt": "2026-05-18T03:28:49Z"
     },
     {
-      "name": "Repo privat #22",
+      "name": "Repo privat #23",
       "description": "",
       "url": null,
       "private": true,
@@ -367,7 +383,7 @@
       "pushedAt": "2026-05-09T20:34:50Z"
     },
     {
-      "name": "Repo privat #23",
+      "name": "Repo privat #24",
       "description": "",
       "url": null,
       "private": true,
@@ -383,7 +399,7 @@
       "pushedAt": "2026-02-19T02:35:26Z"
     },
     {
-      "name": "Repo privat #24",
+      "name": "Repo privat #25",
       "description": "",
       "url": null,
       "private": true,
@@ -399,7 +415,7 @@
       "pushedAt": "2026-02-09T01:48:55Z"
     },
     {
-      "name": "Repo privat #25",
+      "name": "Repo privat #26",
       "description": "",
       "url": null,
       "private": true,
@@ -415,7 +431,7 @@
       "pushedAt": "2025-11-25T06:23:45Z"
     },
     {
-      "name": "Repo privat #26",
+      "name": "Repo privat #27",
       "description": "",
       "url": null,
       "private": true,
@@ -431,7 +447,7 @@
       "pushedAt": "2025-09-08T22:37:55Z"
     },
     {
-      "name": "Repo privat #27",
+      "name": "Repo privat #28",
       "description": "",
       "url": null,
       "private": true,
@@ -447,7 +463,7 @@
       "pushedAt": "2024-12-16T09:52:05Z"
     },
     {
-      "name": "Repo privat #28",
+      "name": "Repo privat #29",
       "description": "",
       "url": null,
       "private": true,
@@ -463,7 +479,7 @@
       "pushedAt": "2024-10-22T09:27:25Z"
     },
     {
-      "name": "Repo privat #29",
+      "name": "Repo privat #30",
       "description": "",
       "url": null,
       "private": true,
@@ -482,16 +498,6 @@
   "leaderboard": [
     {
       "rank": 1,
-      "name": "Scaven",
-      "avatar": "https://github.com/Devastator-19.png?size=48",
-      "qualifying": 31,
-      "additions": 25474,
-      "commits": 50,
-      "fixes": 14,
-      "repos": 5
-    },
-    {
-      "rank": 2,
       "name": "Nyoman Kesuma",
       "avatar": "https://github.com/nyomankesuma.png?size=48",
       "qualifying": 29,
@@ -501,14 +507,24 @@
       "repos": 1
     },
     {
+      "rank": 2,
+      "name": "Scaven",
+      "avatar": "https://github.com/Devastator-19.png?size=48",
+      "qualifying": 28,
+      "additions": 24995,
+      "commits": 46,
+      "fixes": 13,
+      "repos": 5
+    },
+    {
       "rank": 3,
       "name": "Aep Abrag",
       "avatar": "https://github.com/abrag75.png?size=48",
-      "qualifying": 18,
-      "additions": 18104,
-      "commits": 34,
-      "fixes": 15,
-      "repos": 3
+      "qualifying": 24,
+      "additions": 47004,
+      "commits": 47,
+      "fixes": 22,
+      "repos": 4
     },
     {
       "rank": 4,
