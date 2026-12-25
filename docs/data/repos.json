@@ -1,6 +1,6 @@
 {
   "org": "Unitama-Sari-Mas",
-  "generatedAt": "2026-12-25T06:04:59.179Z",
+  "generatedAt": "2026-12-25T13:51:14.323Z",
   "includePrivate": true,
   "leaderDays": 30,
   "leaderMinAdditions": 20,
@@ -8,7 +8,7 @@
     "repos": 30,
     "active": 13,
     "stale": 15,
-    "commits30d": 275,
+    "commits30d": 269,
     "openIssues": 0,
     "openPRs": 6,
     "ciFailing": 0
@@ -137,7 +137,7 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 1,
-      "commits30d": 70,
+      "commits30d": 67,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-12-23T02:27:22Z"
@@ -201,7 +201,7 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 3,
-      "commits30d": 32,
+      "commits30d": 29,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-12-18T01:38:14Z"
@@ -512,8 +512,8 @@
       "avatar": "https://github.com/Devastator-19.png?size=48",
       "qualifying": 28,
       "additions": 24995,
-      "commits": 46,
-      "fixes": 13,
+      "commits": 44,
+      "fixes": 11,
       "repos": 5
     },
     {
@@ -522,7 +522,7 @@
       "avatar": "https://github.com/abrag75.png?size=48",
       "qualifying": 20,
       "additions": 43564,
-      "commits": 42,
+      "commits": 41,
       "fixes": 21,
       "repos": 4
     },
