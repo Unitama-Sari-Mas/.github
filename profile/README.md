@@ -32,22 +32,22 @@ Tim engineering PT. Unitama Sarimas (USM) membangun dan merawat sistem internal:
 ## 📡 Status repo (real-time)
 
 <!--MONITOR:START-->
-**30** repo · **13** aktif · **274** commit (30 hari) · **0** issue terbuka · **6** PR terbuka
+**30** repo · **13** aktif · **279** commit (30 hari) · **0** issue terbuka · **5** PR terbuka
 
 | Repo | Bahasa | Commit 30h | Issue | PR | CI | Status |
 |---|---|---:|---:|---:|:---:|---|
 | 🔒 Repo privat #10 | — | 61 | 0 | 1 | ➖ | 🟢 Aktif |
 | 🔒 Repo privat #8 | — | 51 | 0 | 0 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #5 | — | 44 | 0 | 0 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #3 | — | 31 | 0 | 0 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #6 | — | 44 | 0 | 0 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #1 | — | 38 | 0 | 0 | ➖ | 🟢 Aktif |
 | 🔒 Repo privat #11 | — | 28 | 0 | 0 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #12 | — | 18 | 0 | 3 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #7 | — | 13 | 0 | 0 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #1 | — | 11 | 0 | 0 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #2 | — | 6 | 0 | 1 | ➖ | 🟢 Aktif |
-| 🔒 Repo privat #6 | — | 5 | 0 | 0 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #3 | — | 15 | 0 | 0 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #12 | — | 14 | 0 | 3 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #4 | — | 11 | 0 | 0 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #2 | — | 6 | 0 | 0 | ➖ | 🟢 Aktif |
+| 🔒 Repo privat #7 | — | 5 | 0 | 0 | ➖ | 🟢 Aktif |
 
-<sub>Diperbarui otomatis 29 Des 2026, 14.12 WIB · <a href="https://unitama-sari-mas.github.io/.github/">buka dashboard lengkap</a></sub>
+<sub>Diperbarui otomatis 30 Des 2026, 02.59 WIB · <a href="https://unitama-sari-mas.github.io/.github/">buka dashboard lengkap</a></sub>
 <!--MONITOR:END-->
 
 ## 🏆 Kontributor rajin
@@ -57,7 +57,7 @@ Tim engineering PT. Unitama Sarimas (USM) membangun dan merawat sistem internal:
 |:-:|---|---:|---:|
 | 🥇 | Nyoman Kesuma | 35 | 12.616 |
 | 🥈 | Scaven | 24 | 23.246 |
-| 🥉 | Aep Abrag | 19 | 42.569 |
+| 🥉 | Aep Abrag | 20 | 43.150 |
 | 4 | ariftsx | 17 | 17.443 |
 | 5 | it programmer | 9 | 27.469 |
 
