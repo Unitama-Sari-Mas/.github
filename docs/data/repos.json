@@ -1,6 +1,6 @@
 {
   "org": "Unitama-Sari-Mas",
-  "generatedAt": "2027-01-01T06:58:24.199Z",
+  "generatedAt": "2027-01-01T19:54:03.808Z",
   "includePrivate": true,
   "leaderDays": 30,
   "leaderMinAdditions": 20,
@@ -8,7 +8,7 @@
     "repos": 30,
     "active": 12,
     "stale": 15,
-    "commits30d": 295,
+    "commits30d": 285,
     "openIssues": 0,
     "openPRs": 6,
     "ciFailing": 0
@@ -73,7 +73,7 @@
       "forks": 0,
       "openIssues": 0,
       "openPRs": 2,
-      "commits30d": 50,
+      "commits30d": 40,
       "ci": "none",
       "health": "active",
       "pushedAt": "2026-12-31T02:45:39Z"
@@ -518,16 +518,6 @@
     },
     {
       "rank": 3,
-      "name": "Aep Abrag",
-      "avatar": "https://github.com/abrag75.png?size=48",
-      "qualifying": 20,
-      "additions": 43443,
-      "commits": 51,
-      "fixes": 31,
-      "repos": 4
-    },
-    {
-      "rank": 4,
       "name": "ariftsx",
       "avatar": "https://github.com/ariftsx.png?size=48",
       "qualifying": 20,
@@ -535,6 +525,16 @@
       "commits": 42,
       "fixes": 21,
       "repos": 1
+    },
+    {
+      "rank": 4,
+      "name": "Aep Abrag",
+      "avatar": "https://github.com/abrag75.png?size=48",
+      "qualifying": 18,
+      "additions": 42551,
+      "commits": 48,
+      "fixes": 30,
+      "repos": 4
     },
     {
       "rank": 5,
@@ -558,16 +558,6 @@
     },
     {
       "rank": 7,
-      "name": "gardian-stack",
-      "avatar": "https://github.com/gardian-stack.png?size=48",
-      "qualifying": 1,
-      "additions": 127,
-      "commits": 2,
-      "fixes": 1,
-      "repos": 1
-    },
-    {
-      "rank": 8,
       "name": "USM Dev Server",
       "avatar": null,
       "qualifying": 1,
